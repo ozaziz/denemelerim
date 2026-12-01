@@ -1,0 +1,63 @@
+name: Web uygulaması (ana ekrana eklenen sürüm)
+
+# Siteyi 3 saatte bir okur, veriyi hazırlar ve GitHub Pages'te yayınlar.
+on:
+  schedule:
+    - cron: "23 */3 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "gunun-konulari-web/derle.sh"
+      - "gunun-konulari-web/public/**"
+      - "gunun-konulari-web/veri_guncelle.py"
+      - "gunun-konulari-mobil/src/**"
+      - "gunun-konulari-mobil/www/**"
+      - "gunun-konulari/gunun_konulari.py"
+      - ".github/workflows/web.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: web
+  cancel-in-progress: false
+
+jobs:
+  derle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: gunun-konulari-mobil/package-lock.json }
+      - name: Siteden günün konularını oku
+        run: python gunun-konulari-web/veri_guncelle.py gunun-konulari-web/site
+      - name: Değiştiyse veriyi depoya kaydet (geçmiş günler)
+        run: |
+          git add gunun-konulari-web/veri
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Günün konuları verisi: $(TZ=Europe/Istanbul date +%Y-%m-%d)"
+            git pull --rebase -q && git push
+          fi
+      - run: npm ci
+        working-directory: gunun-konulari-mobil
+      - run: gunun-konulari-web/derle.sh gunun-konulari-web/site
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: gunun-konulari-web/site }
+
+  yayinla:
+    needs: derle
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.dep.outputs.page_url }}
+    steps:
+      - id: dep
+        uses: actions/deploy-pages@v4
