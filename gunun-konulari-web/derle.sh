@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 # Web sürümünü site/ klasörüne derler (mobil uygulamayla aynı arayüz kodu).
 set -euo pipefail
+SITE=${1:-"$(dirname "$0")/site"}
+mkdir -p "$SITE/fonts"
+SITE=$(cd "$SITE" && pwd)   # çağrılan yere göre mutlak yol
 cd "$(dirname "$0")"
 M=../gunun-konulari-mobil
-SITE=${1:-site}
-mkdir -p "$SITE/fonts"
-SITE=$(cd "$SITE" && pwd)
 (cd $M && npx esbuild src/app.js --bundle --minify --format=iife --target=es2019 --define:WEB_SURUMU=true --outfile="$SITE/app.js")
 cp $M/node_modules/@fontsource/amiri/files/amiri-arabic-400-normal.woff2 "$SITE/fonts/amiri-400.woff2"
 cp $M/node_modules/@fontsource/amiri/files/amiri-arabic-700-normal.woff2 "$SITE/fonts/amiri-700.woff2"
