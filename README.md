@@ -1,4 +1,4 @@
-# personal
+# denemelerim
 
 Kişisel projeler.
 

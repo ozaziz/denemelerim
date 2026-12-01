@@ -8,13 +8,13 @@ konular → ayetler (Arapça, meal, mealde arama, paylaş) → tefsir; ayrıca "
 
 ## Dosyaları nereden alırım?
 `main` dalına her değişiklik gönderildiğinde GitHub uygulamaları kendisi derler ve **Releases** sayfasına koyar:
-https://github.com/ozaziz/personal/releases
+https://github.com/ozaziz/denemelerim/releases/latest
 
 - `GununKonulari.apk` → Android
 - `GununKonulari.ipa` → iPhone
 
 ## Android'e kurulum
-1. Telefonda GitHub'a giriş yapıp Releases sayfasından `GununKonulari.apk` dosyasını indirin.
+1. Telefonda https://github.com/ozaziz/denemelerim/releases/latest adresini açın, **Assets** bölümünden `GununKonulari.apk` dosyasını indirin (giriş gerekmez).
 2. Dosyayı açın. "Bilinmeyen uygulamalar" izni istenirse tarayıcıya / dosya yöneticisine izin verin.
 3. Kurulum bitince ana ekranda **Günün Konuları** simgesi çıkar.
 
