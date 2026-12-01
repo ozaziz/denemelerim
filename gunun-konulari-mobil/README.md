@@ -18,7 +18,11 @@ https://github.com/ozaziz/denemelerim/releases/latest
 2. Dosyayı açın. "Bilinmeyen uygulamalar" izni istenirse tarayıcıya / dosya yöneticisine izin verin.
 3. Kurulum bitince ana ekranda **Günün Konuları** simgesi çıkar.
 
-## iPhone'a kurulum (Mac gerekmez)
+## iPhone'a kurulum
+
+> **Önerilen:** iPhone için IPA yerine web uygulamasını kullanın: Safari'de https://ozaziz.github.io/denemelerim/ → Paylaş → **Ana Ekrana Ekle**. Kurulum ve 7 günlük süre sınırı yoktur. Ayrıntı: `../gunun-konulari-web/README.md`.
+
+### IPA ile (Mac gerekmez)
 Apple, mağaza dışı uygulamaları ancak Apple hesabınızla imzalanırsa kabul eder.
 1. Windows bilgisayara **Sideloadly** (sideloadly.io) ve iTunes'u (Apple sitesinden, Microsoft Store sürümü değil) kurun.
 2. Releases sayfasından `GununKonulari.ipa` dosyasını bilgisayara indirin.

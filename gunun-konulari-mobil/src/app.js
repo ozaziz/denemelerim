@@ -9,6 +9,22 @@ const HOSTS = ["www.kuranvemeali.com", "kuranvemeali.com"];
 const KONTROL_DK = 30;               // uygulama açıkken kaç dakikada bir siteye bakılsın
 const UA = "Mozilla/5.0 (Linux; Android 14; Mobile) GununKonulari/1.0";
 const NATIVE = Capacitor.isNativePlatform();
+// Web sürümü (iPhone/Android "Ana Ekrana Ekle"): veriyi GitHub'ın birkaç saatte bir hazırladığı JSON'dan okur.
+const WEB = typeof WEB_SURUMU !== "undefined" && WEB_SURUMU;
+
+async function webVerisi() {
+  const r = await fetch("veri/bugun.json?t=" + Date.now(), { cache: "no-store" });
+  if (!r.ok) throw new Error("Veri alınamadı (" + r.status + ")");
+  const d = await r.json();
+  // Ayet, tefsir ve soru ayrıntılarını telefona kaydet (çevrimdışı ve geçmiş günler için)
+  const c = oku();
+  for (const tur of ["topics", "tefsir", "sorular"]) {
+    c[tur] = Object.assign(c[tur] || {}, (d.detay || {})[tur] || {});
+    const k = Object.keys(c[tur]); if (k.length > 400) k.slice(0, k.length - 400).forEach(x => delete c[tur][x]);
+  }
+  yaz(c);
+  return { tarih: d.tarih, konular: d.konular, sorular: d.sorular, guncellendi: d.guncellendi };
+}
 
 // ---------------------------------------------------------------- ağ
 async function getir(url, derinlik = 0) {
@@ -107,9 +123,11 @@ const bugunStr = () => new Date().toLocaleDateString("sv");   // YYYY-MM-DD (yer
 const saat = () => new Date().toLocaleTimeString("tr-TR", { hour: "2-digit", minute: "2-digit" });
 
 async function bugun() {
-  const gun = bugunStr(), simdi = saat();
+  let gun = bugunStr(); const simdi = saat();
   try {
-    const data = anaSayfa(await getir(SITE + "/"));
+    let data;
+    if (WEB) { const w = await webVerisi(); gun = w.tarih || gun; data = { konular: w.konular, sorular: w.sorular }; }
+    else data = anaSayfa(await getir(SITE + "/"));
     const c = oku(); c.days = c.days || {};
     const eski = c.days[gun];
     const ayni = eski && eski.konular.map(k => k.url).join() === data.konular.map(k => k.url).join();
@@ -130,6 +148,12 @@ async function bugun() {
 async function onbellekli(tur, url, ayristir) {
   const c = oku(); c[tur] = c[tur] || {};
   if (c[tur][url]) return c[tur][url];
+  if (WEB) {
+    await webVerisi();
+    const w = (oku()[tur] || {})[url];
+    if (w) return w;
+    throw new Error("Bu içerik kayıtlı değil. İnternete bağlanınca tekrar deneyin.");
+  }
   const d = ayristir(await getir(url));
   const c2 = oku(); c2[tur] = c2[tur] || {}; c2[tur][url] = d;
   const k = Object.keys(c2[tur]); if (k.length > 300) k.slice(0, 80).forEach(x => delete c2[tur][x]);
