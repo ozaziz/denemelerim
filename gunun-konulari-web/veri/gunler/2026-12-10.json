@@ -2,11 +2,6 @@
  "tarih": "2026-12-10",
  "konular": [
   {
-   "url": "https://www.kuranvemeali.com/nefsini-temizleyen-kurtulmustur-ile-ilgili-ayetler",
-   "baslik": "Nefsini Temizleyen Kurtulmuştur",
-   "ayet_sayisi": "1 ayet"
-  },
-  {
    "url": "https://www.kuranvemeali.com/ofke-ve-bagis-ile-ilgili-ayetler",
    "baslik": "Öfke ve Bağış",
    "ayet_sayisi": "2 ayet"
@@ -15,6 +10,11 @@
    "url": "https://www.kuranvemeali.com/ornek-insanlar-ile-ilgili-ayetler",
    "baslik": "Örnek İnsanlar",
    "ayet_sayisi": "2 ayet"
+  },
+  {
+   "url": "https://www.kuranvemeali.com/rasulullah-sa-en-guzel-ahlak-ornegidir-ile-ilgili-ayetler",
+   "baslik": "Rasülüllah (S.A.) En Güzel Ahlak Örneğidir",
+   "ayet_sayisi": "1 ayet"
   }
  ],
  "sorular": [
