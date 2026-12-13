@@ -1,11 +1,6 @@
 {
- "tarih": "2026-12-13",
+ "tarih": "2026-12-14",
  "konular": [
-  {
-   "url": "https://www.kuranvemeali.com/rasulullah-sa-en-guzel-ahlak-ornegidir-ile-ilgili-ayetler",
-   "baslik": "Rasülüllah (S.A.) En Güzel Ahlak Örneğidir",
-   "ayet_sayisi": "1 ayet"
-  },
   {
    "url": "https://www.kuranvemeali.com/refahin-yayginlastirilmasi-ile-ilgili-ayetler",
    "baslik": "Refahın Yaygınlaştırılması",
@@ -15,6 +10,11 @@
    "url": "https://www.kuranvemeali.com/sabir-ve-sebat-ile-ilgili-ayetler",
    "baslik": "Sabır ve Sebat",
    "ayet_sayisi": "10 ayet"
+  },
+  {
+   "url": "https://www.kuranvemeali.com/servet-hirsina-kapilanlarin-sonu-ile-ilgili-ayetler",
+   "baslik": "Servet Hırsına Kapılanların Sonu",
+   "ayet_sayisi": "2 ayet"
   }
  ],
  "sorular": [
@@ -41,19 +41,6 @@
  ],
  "detay": {
   "topics": {
-   "https://www.kuranvemeali.com/rasulullah-sa-en-guzel-ahlak-ornegidir-ile-ilgili-ayetler": {
-    "baslik": "Rasülüllah (S.A.) En Güzel Ahlak Örneğidir ile ilgili ayetler (1 kayıt)",
-    "ayetler": [
-     {
-      "referans": "Ahzâb / 21. Ayet",
-      "meal_url": "https://www.kuranvemeali.com/ahzab-suresi/21-ayeti-meali",
-      "arapca": "لَقَدْ كَانَ لَكُمْ ف۪ي رَسُولِ اللّٰهِ اُسْوَةٌ حَسَنَةٌ لِمَنْ كَانَ يَرْجُوا اللّٰهَ وَالْيَوْمَ الْاٰخِرَ وَذَكَرَ اللّٰهَ كَث۪يرًاۜ",
-      "meal": "Allah Rasûlü’nde sizin için; Allah’a ve âhirete kavuşmayı uman ve Allah’ı çok çok zikreden kimseler için her bakımdan uyulması gereken mükemmel bir örnek vardır.",
-      "tefsir_url": "https://www.kuranvemeali.com/ahzab-suresi/21-ayeti-tefsiri",
-      "sure_url": "https://www.kuranvemeali.com/ahzab-suresi"
-     }
-    ]
-   },
    "https://www.kuranvemeali.com/refahin-yayginlastirilmasi-ile-ilgili-ayetler": {
     "baslik": "Refahın Yaygınlaştırılması ile ilgili ayetler (1 kayıt)",
     "ayetler": [
@@ -151,17 +138,30 @@
       "sure_url": "https://www.kuranvemeali.com/asr-suresi"
      }
     ]
+   },
+   "https://www.kuranvemeali.com/servet-hirsina-kapilanlarin-sonu-ile-ilgili-ayetler": {
+    "baslik": "Servet Hırsına Kapılanların Sonu ile ilgili ayetler (2 kayıt)",
+    "ayetler": [
+     {
+      "referans": "Hümeze / 1. Ayet",
+      "meal_url": "https://www.kuranvemeali.com/humeze-suresi/1-ayeti-meali",
+      "arapca": "وَيْلٌ لِكُلِّ هُمَزَةٍ لُمَزَةٍۙ",
+      "meal": "İnsanları arkadan çekiştirmeyi, yüzlerine karşı da el, kaş, göz işaretleriyle alay etmeyi âdet hâline getiren her bir kişinin vay hâline!",
+      "tefsir_url": "https://www.kuranvemeali.com/humeze-suresi/1-ayeti-tefsiri",
+      "sure_url": "https://www.kuranvemeali.com/humeze-suresi"
+     },
+     {
+      "referans": "Hümeze / 8. Ayet",
+      "meal_url": "https://www.kuranvemeali.com/humeze-suresi/8-ayeti-meali",
+      "arapca": "اِنَّهَا عَلَيْهِمْ مُؤْصَدَةٌۙ",
+      "meal": "Bu ateş, bir daha asla çıkamayacakları halde onların üzerine kapatılıp kilitlenecek,",
+      "tefsir_url": "https://www.kuranvemeali.com/humeze-suresi/8-ayeti-tefsiri",
+      "sure_url": "https://www.kuranvemeali.com/humeze-suresi"
+     }
+    ]
    }
   },
   "tefsir": {
-   "https://www.kuranvemeali.com/ahzab-suresi/21-ayeti-tefsiri": {
-    "baslik": "Ahzâb Sûresi 21. Ayet Tefsiri",
-    "tefsir": "Resûlullah (s.a.s.), hayatın her sahasında ve her seviyeden insan için en mükemmel bir örnek, en büyük fazilet numûnesidir. O, hem dini hükümleri nazarî olarak tebliğ etmiş, hem de bunları kendi yaşayışıyla tatbik, izah ve tarif etmiştir. Resûl-i Ekrem (s.a.s.) itikatta, amelde, muâmelâtta, ahlâk ve âdâbta örnektir. Savaşta-barışta, zorlukta-kolaylıkta, darlıkta-genişlikte nasıl davranılacağı hususunda da örnektir. O (s.a.s.) manevî sahada bir mürşid, bir âlim ve muallim, en mükemmel bir ahlâk modeli, bir terbiyeci, bir devlet başkanı, bir kumandan, bir diplomat, bir eş, bir baba, bir arkadaş, bir komşu ve insanlar içinde onlardan bir fert olarak her sahada örnek olmuştur. Dolayısıyla müslümanlar, hayatlarının her yönünde Allah Resûlü’nü örnek bir şahsiyet kabul etmeli, onun söz, fiil ve davranışlarını fiilî kıstas olarak alıp, şahsiyet ve karakterlerini ona göre şekillendirmelidirler.\n\nAncak burada Resûlullah (s.a.s.)’i örnek alacak, buna kendini mecbûr hissedecek kimselerin mümeyyiz vasıfları haber verilir. Bunlar:\n\n› Allah’a iman etmek; O’nun huzuruna varıp hayatın hesabını vereceği korkusunu taşımak. Allah’a imanı, Allah sevgisi ve korkusu olmayan onu örnek alamaz.\n\n› Âhirete iman etmek; yaptıklarının hassas terazilerde tartılıp ona göre iyi ya da kötü karşılık göreceğini kesinlikle bilmek. Buna göre Allah’tan ümidi kesen, kıyametin kopacağına inanmayan, bütün himmeti dünya hayatı ve zevkine yönelmiş olan kimseler Efendimiz’i örnek almazlar, alamazlar.\n\n› Allah’ı çok çok zikretmek. Dolayısıyla Allah’tan gâfil olan kimseler Efendimiz’i örnek alamazlar.\n\nHak dostlarından Hâtem-i Esam (k.s.) şöyle der:\n\n“Üç şey var ki, ona üç şey eklenmeden bir şey beklemek boşuna bekleyiştir. Bekleyip bir şey bulacağını iddia eden de yalancıdır. Şöyle ki:\n\nAllah’tan korktuğunu söyleyen kimse, haramlar şöyle dursun şüpheli şeylerden sakınmıyorsa, Allah’tan korkma işinde yalancıdır.\n\nCenneti arzulayan kimse Allah yolunda malını harcamıyorsa yalancıdır.\n\nResûlullah (s.a.s.) için kalbinde sevgi taşıdığını iddia eden kimse fakr hâlini sevmiyorsa o da yine yalancıdır.” (Velîler Ansiklopedisi, I, 263-264)\n\nDemek ki, Allah’a inanan, Allah’ın rahmet ve lütfuna ereceği umudunu taşıyan, bununla birlikte hakkında verilecek nihâî kararın, dünyadaki söz, fiil ve davranışlarının; itikat, ibâdet, muamelât, ahlâk ve adabının; şahsiyet ve karakterinin, Resûlullah (s.a.s.)’in hayatında sergilediği en güzel numûnelere ne derece benzediği hükmüne bağlı olacağı bir “Hüküm Günü”nün geleceğinden şüphesi bulunmayan ve böyle bir korku ve ümit içinde hiçbir zaman Allah’ı dilinden, kalbinden düşürmeyen kimseler, O Üsve-i Hasene (s.a.s.)’i örnek almak için bütün güçlerini sarf ederler. Ebedî kurtuluşlarını onda ararlar.\n\nŞimdi, kendilerine Peygamber (s.a.s.)’i örnek alan mü’minlerin zor zamanda sergiledikleri güzel hallerinden bir kesit sunularak buyruluyor ki:",
-    "kaynak": "Ömer Çelik Tefsiri",
-    "hakkinda": "Ahzâb sûresi Medine’de hicrî beşinci yılın sonlarında inmiştir. 73 âyettir. İsmini, 20. âyette geçen اَلأحْزَابُ (ahzâb) kelimesinden alır. “Ahzâb” topluluk, grup, parti, bölük gibi mânalara gelen اَلْحِزْبُ (hizb) kelimesinin çoğuludur. İnsanın her gün okumayı mutat hale getirdiği dua demetine ve Kur’an’da bir cüz’ün dörtte birine de hizb denilir. Bu sûrede “ahzâb” kelimesiyle, müslümanlara karşı savaşmak için birleşen müşrik Arap kabileleri ve onlara katılan diğer düşman güçleri kastedilir. Mushaf tertîbine göre 33, iniş sırasına göre 97. sûredir.",
-    "konusu": "Resûlullah (s.a.s.)’in şahsında tüm mü’minlere Allah’tan korkup kâfirlere ve münafıklara itaat etmeme, Kur’an’a ittibâ ve Allah’a tevekkül gibi temel ahlâkî esaslara yer vererek başlayan sûrede üç mühim tarihî hâdiseden bahsedilir:\n\n› Hicrî 5. yılın Şevvâl ayında vuku bulan Hendek, diğer ismiyle Ahzâb savaşı ve bu vesileyle münafıkların iç dünyalarının ortaya konması, ruh hallerinin tasvir edilmesi.\n\n› Hicrî 5. yılın Zilkâde ayında yapılan Benî Kurayza gazvesi, bu vesileyle mü’minlere zafer ve ganimetlerin müjdelenmesi.\n\n› Yine Hicrî 5. yılın Zilkâde ayında meydana gelen Peygamberimiz (s.a.s.)’in Hz. Zeynep’le evlenmesi ve bu hâdise esas alınarak evlatlıkla alakalı hükümlerin düzenlenmesi.\n\nBu hâdiseler Ahzâb sûresinin ne zaman indiği hususunda net bir fikir verdiği gibi, sûrede temas edilen diğer konular da bu üç ana hâdise etrafında döner durur. Hususiyle Resûlullah (s.a.s.)’in müstesnâ şahsiyeti, Allah katındaki değeri, kendisine ve hanımlarına mahsus evlenme, boşanma, örtünme hükümleri; mü’minlerin Efendimiz (s.a.s.) ve hanımlarıyla olan içtimâî münâsebetlerine dâir edep kâideleri beyân edilir. Allah ve Rasûlü’ne karşı saygısız davranan kimselerin hem dünya, hem de âhiretteki fecî sonlarından birer manzara sunularak, mü’minlerin bu hususta daha dikkatli olmaları istenir. Sûre din ve kulluk emânetini taşımanın ehemmiyeti ve zorluğunu dile getirerek nihâyete erer.",
-    "nuzul": "Mushaftaki sıralamada otuz üçüncü, iniş sırasına göre doksanıncı sûredir. Âl-i İmrân sûresinden sonra, Mümtehine sûresinden önce Medine’de inmiştir. İbn İshak’a göre hicretten sonra nâzil olmuştur; geliş tarihi bakımından Medine’de nâzil olan sûrelerin dördüncüsüdür."
-   },
    "https://www.kuranvemeali.com/hasr-suresi/7-ayeti-tefsiri": {
     "baslik": "Haşr Sûresi 6-7. Ayet Tefsiri",
     "tefsir": "Savaşsız ve zahmetsiz olarak düşmandan ele geçen mallara “fey” denilir. “Ganimet” ise savaşmak suretiyle ele geçen düşman mallarıdır. Nitekim Nadîr oğullarından elde edilen mallar, at koşturmaya veya deve sürmeye gerek olmaksızın savaşmadan elde edilmişti. Fey ile ganimetin hükümleri farklıdır. Enfâl sûresinin 41. âyetine göre ganimet beşe ayrılır. Beşte biri Allah’a ve Rasûlü’ne yani devlet bütçesine aittir. Kalan beşte dördü savaşa katılan mücahitlere dağıtılır. Fey ise tamamen Allah ve Rasûlü’ne ait olup, Peygamber (s.a.s.) ve ondan sonra gelen halifeler onu diledikleri gibi müslümanların işlerine harcarlar. Nitekim 7. ve 8. âyetler de bu malların kimlere harcanacağı hususuna ayrıca açıklık getirilmektedir.\n\nAllah Teâlâ’nın fey’in bu şekilde taksim edilmesini istemesi, malın sadece zenginler ve güçlüler arasında dolaşıp durmasını engellemek, toplumun fakir kesimlerinin de bundan azami derecede istifadesini sağlamaktır. اَلدُّولَةُ (dûle) kelimesi, dâl harfinin ötresiyle “elden ele dolaşan güzel şey” anlamına gelir. Dâl harfinin fethasıyla اَلدَّوْلَةُ (devlet) ise “sevilen, hoşa giden güzel bir şeyin ardında dolaşmak veya güzel bir şeyin ele geçmesi” mânasına gelir.\n\nİslâm devletinin iktisâdî anlayışının temelini teşkil eden kaidelerden biri de, Kur’ân-ı Kerîm’in koyduğu bu mühim esastır. Yani zenginlik sadece zenginlerin arasında dolaşan bir şey olmaktan çıkarılıp tüm topluma yayılmalıdır. Servet sadece zenginler arasında dolaşmamalı veya zenginler gün be gün daha da zenginleşirken, fakirler daha da fakirleşmemelidirler. Bu açıdan bakıldığında Kur’an’ın sadece mücerret bir kaide ortaya koymakla kalmadığı, bunun yanı sıra bir kısım pratik önlemler aldığı görülecektir. Bunların başında faizi haram kılıp, zekâtı emretmesi gelir. Fey haricinde ganimetlerden beşte birinin fakirlere verilmesini ister. Sadakaya ek olarak, çeşitli kefaretler vasıtasıyla zenginliğin akışının fakirler tarafına olması için infak edilmesini sürekli telkin eder. İslâm’ın ayrıca vefat eden kimsenin bıraktığı servetin en geniş kitleye yayılmasını sağlayacak bir veraset hukuku ihdas ettiği dikkat çeker. Ahlâkî bakımdan cimrilik kötülenirken, cömertlik fazilet olarak teşvik edilir. Zenginlere mallarında fakirlerin payı olduğu ve bu payın hayrat olarak değil, onların hakkı olarak verilmesi gerektiği bildirilir. Fey hakkında emredilen kanuna göre, onun bir kısmı toplumdaki fakir ve muhtaçlara yardım olarak kullanılmalıdır. Bu gerçekler, İslâm devletinin gelir giderlerinin ve genel olarak tüm mali ve iktisadi ilişkilerin, gelir kaynakları üzerinde zenginlerin tekel kuramayacakları ve servetin akışının fakirlerden zenginlere değil, zenginlerden fakirlere akacağı bir biçimde düzenlenmesi gerektiğini açıkça belirtmektedir.\n\nBu sebeple buyruluyor ki:",
@@ -249,6 +249,22 @@
     "hakkinda": "Asr sûresi Mekke’de nâzil olmuştur. 3 âyettir. İsmini, birinci âyette geçen ve “zaman, çağ, devir, insan ömrü, ikindi vakti, asır” gibi mânalara gelen اَلْعَصْرُ (asr) kelimesinden alır. Mushaf tertîbine göre 103, iniş sırasına göre ise 13. sûredir.",
     "konusu": "Zamanın ehemmiyetine dikkat çekilir. İnsanı ebedî zarar ve ziyandan kurtaracak yollar gösterilir.",
     "nuzul": "Mushaftaki sıralamada yüz üçüncü, iniş sırasına göre on üçüncü sûredir. İnşirah sûresinden sonra, Âdiyât sûresinden önce Mekke’de inmiştir. Medine’de indiğine dair rivayet de vardır (bk. Şevkânî, V, 579)."
+   },
+   "https://www.kuranvemeali.com/humeze-suresi/1-ayeti-tefsiri": {
+    "baslik": "Hümeze Sûresi 1-3. Ayet Tefsiri",
+    "tefsir": "Burada Cenâb-ı Hakk’ın “veyl olsun, yazıklar olsun” tehdidine müstahak bir insan tipi dikkatlere sunulur. Onun, Allah’ın kahır, gazap ve azabını celbedici son derece çirkin vasıfları gözler önüne serilir:\n\nO, هُمَزَةٌ (hümeze) ve لُمَزَةٌ (lümeze)dir. Hümeze, “hemz” kelimesinden gelir. Hemz; kırmak, dürtmek, yere çalmak demektir. Buna göre “hümeze”, insanların namus, nesep ve haysiyetiyle oynamayı, onları incitmeyi, kötüleyip kınamayı, gıybet etmeyi, şeref ve onurlarını yaralamayı âdet edinmiş koğucu kimselerdir. Lümeze ise “lemz” kelimesinden gelir. Lemz; mızrak saplar gibi yaralamak, ayıplamak, kaş göz kırparak eğlenmek niyetiyle birini diğerine göstermek gibi mânalara gelir. “Lümeze” de herkesi ayıplamayı, şuna buna ayıp ve kusur isnat ederek eğlenmeyi, kaş göz işaretleriyle birini başkalarına göstererek aşağılamayı âdet haline getiren kimselerdir.\n\nHâsılı “hümeze” ve “lümeze”, ister arkasından ister yüzüne karşı olsun; gerek bedeni, gerek namusu, gerek nesebi, soyu sopuyla alakalı olsun; gerek sözle gerekse el, kaş, göz işaretleriyle olsun, duyduğunda veya gördüğünde bir insanı üzecek, gönlünü incitecek her türlü çirkin söz, fiil ve davranışları içine almakta ve bunların hepsini yasaklamaktadır. Bu beyân, Cenâb-ı Hakk’ın kullarını ne kadar çok sevdiğini, onlara ne kadar çok değer verdiğini ve onların haklarını, şeref ve haysiyetlerini korumaya ne kadar ehemmiyet verdiğini gösteren apaçık işaretlerdir. Nitekim şu âyet-i kerîmeler, burada “hemz ve lemz” olarak hülâsa edilen mezmûm hal ve hareketleri daha açık bir şekilde açıklayıp yasaklamaktadır:\n\n“Ey iman edenler! Bir topluluk bir başka toplulukla alay etmesin; belki de o alaya aldıkları kendilerinden daha hayırlıdır. Kadınlar da başka kadınlarla alay etmesinler; belki o alaya aldıkları kendilerinden daha hayırlıdır. Birbirinizi ayıplamayın; birbirinizi incitici, aşağılayıcı kötü lakaplarla çağırmayın. Bir insan iman ettikten sonra onu fâsıklığı çağrıştıran bir isimle çağırmak ne kötü bir davranıştır ve böyle yapıp imandan sonra fâsıklık damgası yemek de ne kötüdür. Bu tür davranışların ardından kim tevbe edip Allah’a yönelmezse, işte onlar zâlimlerin tâ kendileridir. Ey iman edenler! Zannın çoğundan sakının; çünkü zannın bir kısmı günahtır. Birbirinizin gizli hallerini ve kusurlarını araştırmayın. Birbirinizin gıybetini yapmayın. Herhangi biriniz ölmüş kardeşinin etini yemekten hoşlanır mı? İşte bundan tiksindiniz! Allah’a gönülden saygı besleyip O’na karşı gelmekten sakının. Şüphesiz Allah, tevbeleri çokça kabul edendir, engin merhamet sahibidir.” (Hucurât 49/11-12)\n\nİnsanı böyle günahlara sevk eden sebep, mânayı değil maddeyi sevmek, âhireti bırakıp dünyaya sarılmak, malın mülkün çokluğu ile şımarmak, geçerli değer ölçüsü olarak sadece maddeyi kabul edip başkalarını küçük görmektir. Bu yüzdendir ki, o hümeze ve lümeze’nin helâl haram demeden mal biriktirdiği; cimriliğinin ve maddeye tapan bir kişi olduğunun bir işareti olarak da onu tek tek saydığı belirtilir. Malına öyle tapmaktadır ki, Allah’ı ve ölümü unutmakta; malının gerçekte kendinin değil, kendisine imtihan için geçici bir süreliğine emâneten verildiğini, bir süre sonra onları dünyada bırakıp gideceğini aklına getirmemekte; dolayısıyla onda Allah’ın ve muhtaçların hakları olduğunu unutmakta; durmadan “benim malım, benim mülküm” diyerek bunun kendini ebedi yaşatacağı gafletine düşmektedir. Halbuki gerçek, onun sandığı gibi değildir. Ölümle bütün dünya malı dünyada bırakılacak ve insan âhirette sadece yaptıklarıyla baş başa kalacaktır:",
+    "kaynak": "Ömer Çelik Tefsiri",
+    "hakkinda": "Hümeze sûresi Mekke’de nâzil olmuştur. 9 âyettir. İsmini birinci ayetteki اَلْهُمَزَةُ (hümeze) kelimesinden alır. Hümeze, birilerini arkasından çekiştirmeyi, kaş göz işaretiyle kötülemeyi, alay etmeyi alışkanlık haline getirmiş kimse demektir. Mushaf tertîbinde 104, iniş sırasına göre ise 32. sûredir.",
+    "konusu": "İnsanları ayıplamanın, onları alaya alıp kınamanın, gıybetlerini yapmanın, hâsılı ona zarar verecek sözlü veya fiili, açıktan veya gizliden zarar vermenin kötülüğü haber verilir. Böyle davranan bedbahtların varacağı cehennemin tasviri yapılır.",
+    "nuzul": "Mushaftaki sıralamada yüz dördüncü, iniş sırasına göre otuz ikinci sûredir. Kıyâmet sûresinden sonra, Mürselât sûresinden önce Mekke’de inmiştir."
+   },
+   "https://www.kuranvemeali.com/humeze-suresi/8-ayeti-tefsiri": {
+    "baslik": "Hümeze Sûresi 4-9. Ayet Tefsiri",
+    "tefsir": "Allah’a kulluğu bırakıp malına tapan, diliyle ve kaş göz işaretleriyle insanları yaralayan o bedbahtlar, öte dünyada اَلْحُطَمَةُ (Hutame)ye atılacaklardır. Hutame, cehennemin bir ismidir. “Kırıp geçiren, parçalayan” demektir. Çünkü cehennem, içine atılanları yakmakta, kırıp parçalamaktadır. Burada cehenneme “hutame” denmesinde şöyle bir incelik vardır: “Hutame”, hümeze ve lümeze vezinlerine uygundur. Hümeze, lümeze, söz ve davranışlarıyla insanların onurlarını kıran, şeref ve haysiyetlerini inciten, mahveden insandır. Bu davranışlarına tam uygun bir ceza olarak onlar, içine düşenleri çatır çatır kıracak ve mahvedecek olan “hutame”ye atılmaktadırlar. Yine bu “hutame” isminde, cehenneme atılanların, ateş içinde yandıkça çatır çatır kırılan odunlar gibi olacaklarına da işaret vardır. Burada hümeze ve lümeze takımına âdeta şöyle denilmektedir: “Ey başkasının şahsiyetini, şeref ve haysiyetini kıran, taşlayan, ayıplayan ahmak! Önünde seni de böyle kırıp parçalayacak Hutame vardır.”\n\nOnların Hutame’ye atlışları لَيُنْبَذَنَّ (le yünbezenne) fiiliyle haber verilir. اَلنَّبْذُ (nebez), bir şeyi hiç değer vermeden, kıymetsiz ve hakir görerek atmak mânasına gelir. Bu dünyada zenginliği sebebiyle kendini değerli sanan o kişi kıyamet günü hakir biri olarak cehenneme atılacaktır. Burada Hutame, Allah Teâlâ’ya izâfe edilerek نَارُ اللّٰهِ (nârullâh) yâni “Allah’ın ateşi” olarak tarif edilir. Kur’ân-ı Kerîm’de sadece burada böyle bir ifade geçmektedir. Bunun hikmeti, sadece o ateşin dehşetini ve korkunçluğunu anlatmak için değil, aynı zamanda dünyada mal varlığı sebebiyle gurura kapılıp böbürlenenlerin Cenâb-ı Hak katında ne kadar nefretle karşılandıklarını belirtmek içindir. Allah Teâlâ, o gibileri yakacak olan bu ateşe mahsus olmak üzere onu kendine nispet etmiştir.\n\nHutâme’nin ateşi ta gönüllere kadar yükselecek ve onları yakacaktır. Bu ifade iki incelik taşır. Birincisi; gönül bedenin en nazik yeridir, en çok acıyı o duyar. En küçük acıyı bile hisseder. Ateşin oraya ulaşması, cehennemde yananların ne kadar dehşetli bir acı duyacaklarını ifade eder. İkincisi; gönül düşüncelerin mahallidir. İşte ateş, o kötü niyetleri, düşünceleri, bâtıl itikatları taşıyan gönülleri saracak ve bu kötü düşünceleri sebebiyle onları yakıp kavuracaktır.\n\nVasıfları anlatılan suçlular, cehenneme atılacak, cehennem üstlerine kapatılacaktır. Onlar için, değil kapı veya pencere, bir delik bile olmayacaktır. Üzerlerine yüksek sütunlar dikilecektir. Yahut, bu suçlular, yüksek sütunlar ile bağlanacaklardır. Yahut ateşin alevi uzun sütunlar şeklinde yükselecektir. Hâsılı onlar azap üstüne azaba, ceza üstüne cezaya uğratılacaklardır. Rabbimiz bütün kullarını azabından, cehenneminden muhafaza buyursun! Amin!...\n\nÂhireti unutup maddeye taparak insanların maddi manevî haklarına tecavüz eden kâfirlerin daha ziyade âhirette karşılaşacakları kötü akıbeti haber veren Hümeze sûresini, böyle zalimlere Cenâb-ı Hakk’ın dünyada bile hadlerini bildireceğini hatırlatan Fîl sûresi takip edecektir:",
+    "kaynak": "Ömer Çelik Tefsiri",
+    "hakkinda": "Hümeze sûresi Mekke’de nâzil olmuştur. 9 âyettir. İsmini birinci ayetteki اَلْهُمَزَةُ (hümeze) kelimesinden alır. Hümeze, birilerini arkasından çekiştirmeyi, kaş göz işaretiyle kötülemeyi, alay etmeyi alışkanlık haline getirmiş kimse demektir. Mushaf tertîbinde 104, iniş sırasına göre ise 32. sûredir.",
+    "konusu": "İnsanları ayıplamanın, onları alaya alıp kınamanın, gıybetlerini yapmanın, hâsılı ona zarar verecek sözlü veya fiili, açıktan veya gizliden zarar vermenin kötülüğü haber verilir. Böyle davranan bedbahtların varacağı cehennemin tasviri yapılır.",
+    "nuzul": "Mushaftaki sıralamada yüz dördüncü, iniş sırasına göre otuz ikinci sûredir. Kıyâmet sûresinden sonra, Mürselât sûresinden önce Mekke’de inmiştir."
    }
   },
   "sorular": {
