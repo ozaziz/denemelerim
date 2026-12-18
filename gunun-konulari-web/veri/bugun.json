@@ -1,11 +1,6 @@
 {
- "tarih": "2026-12-18",
+ "tarih": "2026-12-19",
  "konular": [
-  {
-   "url": "https://www.kuranvemeali.com/sovmek-ile-ilgili-ayetler",
-   "baslik": "Sövmek",
-   "ayet_sayisi": "1 ayet"
-  },
   {
    "url": "https://www.kuranvemeali.com/sehvetlerine-uyanlar-ile-ilgili-ayetler",
    "baslik": "Şehvetlerine Uyanlar",
@@ -15,6 +10,11 @@
    "url": "https://www.kuranvemeali.com/sahitlikte-dogruluk-ile-ilgili-ayetler",
    "baslik": "Şahitlikte Doğruluk",
    "ayet_sayisi": "7 ayet"
+  },
+  {
+   "url": "https://www.kuranvemeali.com/tatli-dil-ile-ilgili-ayetler",
+   "baslik": "Tatlı Dil",
+   "ayet_sayisi": "1 ayet"
   }
  ],
  "sorular": [
@@ -41,19 +41,6 @@
  ],
  "detay": {
   "topics": {
-   "https://www.kuranvemeali.com/sovmek-ile-ilgili-ayetler": {
-    "baslik": "Sövmek ile ilgili ayetler (1 kayıt)",
-    "ayetler": [
-     {
-      "referans": "En'âm / 109. Ayet",
-      "meal_url": "https://www.kuranvemeali.com/enam-suresi/109-ayeti-meali",
-      "arapca": "وَاَقْسَمُوا بِاللّٰهِ جَهْدَ اَيْمَانِهِمْ لَئِنْ جَٓاءَتْهُمْ اٰيَةٌ لَيُؤْمِنُنَّ بِهَاۜ قُلْ اِنَّمَا الْاٰيَاتُ عِنْدَ اللّٰهِ وَمَا يُشْعِرُكُمْۙ اَنَّهَٓا اِذَا جَٓاءَتْ لَا يُؤْمِنُونَ",
-      "meal": "Kendilerine bir mûcize geldiği takdirde ona kesin olarak inanacaklarına dair var güçleriyle Allah’a yemin ettiler. De ki: “Mûcizeler ancak Allah katındadır.” İstedikleri mûcize gelse bile, yine ona inanmayacaklarının farkında değil misiniz?",
-      "tefsir_url": "https://www.kuranvemeali.com/enam-suresi/109-ayeti-tefsiri",
-      "sure_url": "https://www.kuranvemeali.com/enam-suresi"
-     }
-    ]
-   },
    "https://www.kuranvemeali.com/sehvetlerine-uyanlar-ile-ilgili-ayetler": {
     "baslik": "Şehvetlerine Uyanlar ile ilgili ayetler (1 kayıt)",
     "ayetler": [
@@ -127,17 +114,22 @@
       "sure_url": "https://www.kuranvemeali.com/mearic-suresi"
      }
     ]
+   },
+   "https://www.kuranvemeali.com/tatli-dil-ile-ilgili-ayetler": {
+    "baslik": "Tatlı Dil ile ilgili ayetler (1 kayıt)",
+    "ayetler": [
+     {
+      "referans": "İsrâ / 28. Ayet",
+      "meal_url": "https://www.kuranvemeali.com/isra-suresi/28-ayeti-meali",
+      "arapca": "وَاِمَّا تُعْرِضَنَّ عَنْهُمُ ابْتِغَٓاءَ رَحْمَةٍ مِنْ رَبِّكَ تَرْجُوهَا فَقُلْ لَهُمْ قَوْلًا مَيْسُورًا",
+      "meal": "Rasûlüm! Muhtaçlara vermek üzere Rabbinden bir nimet beklerken, elinde vereceğin bir şey bulunmadığı için isteyenlerden yüz çevirmek mecburiyetinde kalırsan, o zaman hiç olmazsa onlara gönül alıcı bir söz söyle!",
+      "tefsir_url": "https://www.kuranvemeali.com/isra-suresi/28-ayeti-tefsiri",
+      "sure_url": "https://www.kuranvemeali.com/isra-suresi"
+     }
+    ]
    }
   },
   "tefsir": {
-   "https://www.kuranvemeali.com/enam-suresi/109-ayeti-tefsiri": {
-    "baslik": "En'âm Sûresi 109-110. Ayet Tefsiri",
-    "tefsir": "Allah Resûlü (s.a.s.) İslâm’ı tebliğ ederken münkirlerin şiddetli tepkileriyle karşılaşıyordu. İman etmelerini çok arzu etmesine rağmen, onlar tam aksine küfürde inat ve ısrar ediyor; inanmaları için Peygamberimizden olur olmaz mûcizeler istiyorlardı. Muhtemelen sahâbe-i kirâm da zaman zaman, iyi niyetleri sebebiyle, kâfirlerin mûcize talebinde samimi olduklarını düşünüyor, bir mûcize gösterildiği takdirde iman edebileceklerini zannediyorlardı. Âyetler, kâfirlerin bu taleplerinde samimi olmadıklarını, mûcize gösterildiğinde bile iman etmeyeceklerini, mü’minlerin bu gerçeğin farkında olmaları gerektiğini haber verir. Çünkü onların mûcize talebindeki niyetleri inanmak değil, Allah Râsûlü (s.a.s.)’i güç durumda bırakmaktı. Bu bozuk niyetleri ve çirkin tutumları sebebiyle, Allah onların gönüllerini ve gözlerini çevirir; gönülleri bir tarafa gözleri başka bir tarafa döner, şaşkınlık ve tereddüt içinde kalırlar. Daha önce iman etmedikleri gibi, mûcizeyi gördükten sonra da uyanıp gerçeği anlamazlar; basîretsizlikleri ve azgınlıkları içinde körü körüne yuvarlanıp giderler.\n\nKur’ân-ı Kerîm’de münkirlerin ne tür mûcizeler talep ettiklerine dair bilgiler yer alır. Gelen âyette onların bir kısmına temas edilmekte ve bunların gerçekleşmesi halinde bile inatçı kâfirlerin hidâyete erişmelerinin zor olacağı bildirilmektedir:",
-    "kaynak": "Ömer Çelik Tefsiri",
-    "hakkinda": "En‘âm sûresi çoğunluğun görüşüne göre Mekke’de bir defada inmiştir. Ancak üç veya altı âyetinin Medine’de indiğine dair bir görüş de bulunmaktadır. 165 ayettir. Mushaftaki tertibe göre 6, iniş sırasına göre 55. sûredir. Sûreye isim olan اَلأنْعَامُ (en‘âm) kelimesi Arapça’da “deve, sığır ve koyun gibi evcil hayvanlar, ceylan, geyik ve benzeri yabani hayvanlar ve bir takım binek hayvanları” mânasında kullanılmaktadır. Bu kelime sûrenin 136, 138, 139 ve 142. âyetlerinde altı kez tekrar edilmiştir.",
-    "konusu": "Esasen İslâm’ın inanç esaslarının işlendiği bu sûrede özetle şu mevzular yer almaktadır:\n\n› Allah’ın birliğinin delilleri; ilim, irade, kudret gibi sıfatları beyân edilerek şirkin geçersizliği ve âhirette sebep olacağı vahim neticeleri haber verilir. İslâm inancını kabul etmeyen kâfirlerin, Kur’an’ın davetine bigâne kaldıkları takdirde, kendilerinden önceki kâfirlerin uğradıkları hazin akıbete uğrayacakları ikazı yapılır.\n\n› Peygamberin tebliğ vazifesi ve bu vazifeyi ifâ ederken kullandığı imkânların sınırlı oluşu, zengin veya fakir her seviyeden muhatapla münâsebetleri ele alınmakta, özellikle çevreden gelen baskılar sebebiyle fakir müslümanlara olması gereken ilginin azaltılmaması istenmektedir.\n\n› Tevhid mücâdelesinde Resûlullah (s.a.s.) ve etrafındaki müslümanları teselli etmek, münkirlerden gelecek eziyetlere karşı sabırlı olmaya teşvik etmek ve takip edilmesi gereken bir tebliğ metodunu öğretmek gayesiyle Hz. İbrâhim’in putperest kavmiyle olan münâsebetleri, onları şirkten vazgeçirmek için getirdiği deliller üzerinde durulur. Efendimiz’den önceki bütün peygamberlerin hep aynı hidâyet yolunun yolcuları oldukları ve insanları bu doğru yola davet ettikleri, dolayısıyla Peygamberimiz’e düşen vazifenin onların nurlu izinden yürümek olduğu beyân edilir.\n\n› Bir kısım hayvanlar ve ziraat mahsulleriyle alakalı olarak putperest Arapların benimsedikleri yanlış uygulamalar dile getirilip reddedilir ve bu hususta uyulması gereken İslâmî kâideler açıklanır. Haram ve helâli belirleme yetkisinin sadece Allah’a ait olduğu ortaya konur.\n\n› Son olarak ana-babaya iyilik, çocukları öldürmemek, günahları terk etmek, yetim malı yememek, adâletli olmak ve benzeri gibi İslâm’ın temel ahlâkî esasları tekrar edilerek tabi olunacak dosdoğru yolun bu olduğu, bütün ilâhî kitapların hep bu esasları getirdiği, dolayısıyla ölüp âhiret gerçeği ile karşılaşmadan önce bu esaslara uygun bir şekilde iman ederek sadece Allah için bir kulluk yapmanın gereği üzerinde durulur. Yaratılmış olmanın ve imtihan edilmenin gayesi de zaten budur.",
-    "nuzul": "Mushaftaki sıralamada 6., iniş sırasına göre 55. sûredir. Hicr sûresinden sonra, Sâffât sûresinden önce Mekke’de nâzil olmuştur. Tamamına yakınının Mekke’de indiği hususunda ittifak vardır. Abdullah b. Ömer’e ulaşan bir rivayete göre Hz. Peygamber şöyle buyurmuştur: “En‘âm sûresi bana toplu olarak indi. 70.000 melek tesbih ve hamd sözleriyle bu sûrenin inişine eşlik etti” (Taberânî, el-Mu‘cemü’s-sağ^r, I, 145). Abdullah b. Abbas’tan aktarılan bir rivayette de Mekke’de “bir defada” indiği teyit edilmiştir (Taberânî, el-Mu‘cemü’l-kebîr, XX, 215). Ancak birkaç âyetinin Medine’de indiğine dair görüşler de vardır (bk. İbn Atıyye, II, 265; Elmalılı, III, 1861)."
-   },
    "https://www.kuranvemeali.com/meryem-suresi/59-ayeti-tefsiri": {
     "baslik": "Meryem Sûresi 59. Ayet Tefsiri",
     "tefsir": "خَلْفٌ (half), arka demektir. Kişinin ardından gelen kimselere “half” denir. Kelime lâmın fethasıyla خَلَفٌ (halef) diye okunduğunda, kişinin ardından gelen kimselerin hayırlı insanlar olduğunu; burada olduğu gibi lâmın sukûnuyla خَلْفٌ “half” diye okunduğunda ardından gelenlerin kötü insanlar olduğunu belirtir. İşte yüksek bir ahlâkî kemâle ve şerefe sahip peygamberlerin ardından böyle hayırsız nesiller gelmiş, bunlar namazı terk etmişlerdir. Bundan maksat onların dinin emirlerine uymayı ve yasaklarından kaçınmayı terk etmiş olmalarıdır. Kulluğun en önemli alameti ve şiarı olması itibariyle burada özellikle namaz söz konusu edilmiştir. Dolayısıyla onlar namaz başta olmak üzere dinî buyrukları hiçe sayınca bütünüyle şehvetlerinin, nefsânî arzularının peşine düşmüşlerdir. Zaten hakkın ve doğrunun dışındaki her şeyin bâtıl olduğunda şüphe yoktur.\n\nÂyette geçen اَلْغَيُّ(gayy), kelime olarak “hüsran ve şer” mânasına gelir. İşte bu kişiler, dünyadaki kötülük ve azgınlıklarına mukâbil büyük bir cezaya çarptırılacaklardır. Abdullah b. Mesûd (r.a.) “gayy”ın, cehennemde yiyecekleri son derece pis çok derin bir vâdi olduğunu söyler. Bir başka rivayette de orada kan ve irin aktığı haber verilir. (Taberî, Câmi‘u’l-beyân, XVI, 126-127)\n\nBu âyeti ve izahını okuyan her insan, elbetteki böyle kötü bir sonuca uğramamak için Rabbinden bir kurtuluş yolu isteme ihtiyacı duyacaktır. Sonsuz merhamet sahibi olan Rabbimiz, istenilen bu kurtuluş yolunu göstermek üzere buyuruyor ki:",
@@ -201,6 +193,14 @@
     "hakkinda": "Meâric sûresi Mekke’de nâzil olmuştur. 44 âyettir. İsmini, 3. ayette geçen ve “yükselme dereceleri, mertebeleri” mânasına gelen اَلْمَعَارِجُ (meâric) kelimesinden alır. Ayrıca سَاَلَ سَٓائِلٌ (Seele sâil) ve اَلْوَاقِعُ (Vâki) isimleriyle de anılır. Mushaf tertibine göre 70, iniş sırasına göre ise 79. sûredir.",
     "konusu": "Sûrede kıyâmet, yeniden diriliş, mahşer gününün dehşetli halleri, cennet ve cehennem tasvirleri yer alır. Cehennemden kurtulacak mü’minlerin, sahip olmaları lazım gelen meziyetlerin, güzel ahlâkın ana çizgileri belirlenir. Müşriklerin Peygamber (s.a.s.)’e olan itirazları değerlendirilerek uyarıcı cevaplar verilir.",
     "nuzul": "Mushaftaki sıralamada yetmişinci, iniş sırasına göre yetmiş dokuzuncu sûredir. Hâkka sûresinden sonra, Nebe’ sûresinden önce Mekke’de inmiştir. 24. âyetinin Medine’de indiğine dair rivayet genel kabul görmemiştir (İbn Âşûr, XXIX, 152)."
+   },
+   "https://www.kuranvemeali.com/isra-suresi/28-ayeti-tefsiri": {
+    "baslik": "İsrâ Sûresi 28-30. Ayet Tefsiri",
+    "tefsir": "Rızkı veren Allah’tır; dilediğine bol verir, dilediğine az verir. Bu gerçekten hareketle insanlardan bir kısmı verecek durumda, bir kısmı ise alacak durumdadır. Öncelikle malî imkânları bakımından veya toplum içindeki mevkii itibariyle verecek durumda olanlara, ihtiyaç beyân eden kimselere karşı nasıl muamele edecekleri bildirilir. Buna göre eğer imkânlar müsaitse verilip ihtiyaçlar karşılanacak, değilse o kırık gönüllü insanlar, “Allah bize de size de ihsanda bulunsun”, “inşallah imkân olunca gereği yapılacak” gibi tatlı sözlerle ve güler yüzle uğurlanacaktır. Onurlarını rencide edici ve gönüllerini incitici küçük-büyük her türlü hareket ve sözden kaçınılacaktır. Yûnus Emre ne güzel söyler.\n\n“Fukarâ kalbine her kim dokuna\n\nDokuna sînesi Allah okuna.”\n\nBu hususta en güzel örnek şüphesiz Sevgili Peygamberimiz (s.a.s.)’dir. Resûl-i Ekrem (s.a.s.), verme husûsunda insanların en eli açık olanı idi. Onun cömertliği bizim akıl ve hayâlimizin ötesinde idi. Onun bu yönünü Enes (r.a.) şöyle anlatır:\n\n“Peygamber Efendimiz, İslâm için kendisinden ne istenirse onu mutlaka verirdi. Hele bir keresinde yanına gelen birisine iki dağ arasını dolduran bir koyun sürüsü vermişti… Adam kabilesine dönünce:\n\n«– Ey kavmim! Koşun, müslüman olun! Çünkü Muhammed, fakirlik ve ihtiyaç korkusu duymadan çok büyük ikram ve ihsanlarda bulunuyor» dedi. Kimileri, sırf dünyalık elde etmek için müslüman olurlardı. Fakat çok geçmeden müslümanlık onların gözünde, dünyadan ve üzerindeki her şeyden daha değerli bir hâle gelirdi.” (Müslim, Fezâil 57-58)\n\nEfendimiz’in bu yüce ahlâkıyla ilgili diğer bir rivayet de şöyledir:\n\nMedineli müslümanlardan bir kısmı Resûlullah (s.a.s.)’den bir şeyler istediler. O da verdi. Sonra yine istediler. Efendimiz, elindekiler bitinceye kadar verdi. Verebileceği şeyler tükenince, onlara şöyle hitâb etti:\n\n“Yanımda bir şey olsaydı, sizden esirgemez verirdim. Kim dilenmekten çekinir ve iffetli davranırsa, Allah onun iffetini artırır. Kim tok gözlü olmak isterse, Allah onu başkalarına muhtaç olmaktan kurtarır. Kim de sabretmeye gayret ederse, Allah ona sabır verir. Hiçbir kimseye, sabırdan daha hayırlı ve büyük bir lutufta bulunulmamıştır.” (Buhârî, Zekât 50; Müslim, Zekât 124)\n\nİhtiyacı açıkça belli olduğu halde, iffetinden dolayı isteyemeyen kimseler bulunduğu gibi, ihtiyacını çekinmeden arz edenler de olabilir. Bunları da kırmamak, güzellikle ve gönüllerini hoş ederek göndermek gerekir. “Ben cimri değilim” (Müslim, Zekât 127) buyuran ve cömertliği kendisine şiâr edinen Allah Resûlü (s.a.s.), bu âyet-i kerîmelerinde öğrettiği edep çerçevesinde kendisinden isteyen kimseleri geri çevirmeyi hiç arzu etmez, elinde varsa verir, yoksa, onlara güzellikle muamele eder ve “geldiği zaman vereceğine” dâir vaatte bulunurdu.\n\nResûlullah (s.a.s.) vermenin ölçüsünü şöyle belirlemektedir:\n\n“Ey insanoğlu! İhtiyacından fazla olan malını insanlara vermen senin için iyi, vermemen kötüdür. İhtiyacını yetecek kadarını elinde tutmandan dolayı ayıplanmazsın. Geçimini üstlendiklerinden başlamak suretiyle iyilik et. Veren el alan elden üstündür.” (Müslim, Zekât 97)\n\nAncak verirken veya ihtiyaçlar için harcama yaparken itidalli hareket etmek, orta yolu tutmak, cimrilik ve İsrâftan kaçınarak İslâm’ın emrettiği cömertliğe uygun davranmak lazımdır. müslümanın, yaptıklarına pişman olmadan infak hayatına devam edebilmesi için bu ölçü şarttır. Zaten bütün ahlâkî güzellikler, ifrat ve tefrit noktalarından uzak durarak orta yolu bulmakla gerçekleşir.\n\nUnutmamak gerekir ki, rızkı veren Allah’tır. Dilediğine bol, dilediğine az verir. Bunun için, sahip olduğu nimetlerden dolayı hiç kimsenin bir başkasına üstünlük taslamaya hakkı yoktur. Elindeki imkânlar az olanlar da, bunu bir ayıp ve aşağılık vesilesi görmemelidirler. Netice itibariyle herkes hakkına razı olmalı, elindeki nimetleri artırma hırsıyla başkalarının hakkına göz dikmemeli, hele hele rızık endişesiyle çocukların canlarına kıymak gibi bir cinâyete asla teşebbüs etmemelidir:",
+    "kaynak": "Ömer Çelik Tefsiri",
+    "hakkinda": "İsrâ sûresi Mekke’de inmiştir. 111 âyettir. Sûre ismini, birinci âyette geçen ve “gece yürütmek” mânasına gelen اَلإسْرَاءُ (isrâ) kelimesinden alır. Bu kelime, Resûlullah (s.a.s.)’in Mirâç gecesi Mekke’deki Mescid-i Haram’dan Kudüs’teki Mescid-i Aksâ’ya geceleyin götürülmesini beyân eder. Sûrenin bundan başka Allah’ı bütün noksan sıfatlardan tenzîh ederek başlaması sebebiyle سُبْحَانَ (Sübhân) ve İsrâiloğulları’nın iki defa sürgün edilmelerinden bahsetmesi sebebiyle de بَن۪يۤ اِسْرَاۤء۪يلَ (Benî İsrâîl) gibi isimleri vardır. Mushaf tertîbine göre 17, nüzûl sırasına göre 50. sûredir.",
+    "konusu": "İsrâ sûresi ağırlıklı olarak Resûlullah (s.a.s.)’in İsrâ mûcizesinden ve Miraç gecesi Efendimize verilmiş olup İslâm’ın esasını teşkil eden bir kısım dinî ve ahlâkî tâlimatlardan bahseder. Bununla birlikte İsrâiloğulları’nın fıtratı ve isyan edip fitne çıkarmaları sebebiyle iki defa sürgüne gönderilmeleri; Yüce Allah'ın varlığına, birliğine ve kudretine dair deliller; Peygamber Efendimizin risâleti, Kur’ân-ı Kerîm’in mûcize oluşu ve bir kısım hususiyetleri üzerinde durulur. Sûrenin muhtevâsına uygun bir tarzda Hz. Âdem ile İblîs ve Hz. Mûsâ ile Firavun kıssalarından kısa kısa kesitler sunulur. Ayrıca mü’minlerin ve kâfirlerin âhiretteki durumları beyân edilir. Son olarak da tekrar Kur’ân-ı Kerîm’in, ona tâzimin, namazın, dua ve hamdin ehemmiyeti dikkatlere arz edilir.",
+    "nuzul": "Mushaftaki sıralamada on yedinci, iniş sırasına göre ellinci sûredir. Kasas sûresinden sonra, Yûnus sûresinden önce Mekke döneminde inmiştir. 26, 32-33, 60, 73-74, 80, 107-111. âyetlerle diğer bazılarının Medine’de indiği yolunda değişik rivayetler varsa da, büyük ihtimalle tamamı Mekke’de nâzil olmuştur. İbn Âşûr, bu rivayetlerin, söz konusu âyetlerin içerdiği hükümlerin Medine dönemindekilerin muhtevasını hatırlatmasından ileri gelmiş olabileceğini, fakat bunun sağlam bir gerekçe olmadığını ifade eder (XV, 6)."
    }
   },
   "sorular": {
