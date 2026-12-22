@@ -2,11 +2,6 @@
  "tarih": "2026-12-22",
  "konular": [
   {
-   "url": "https://www.kuranvemeali.com/tatli-dil-ile-ilgili-ayetler",
-   "baslik": "Tatlı Dil",
-   "ayet_sayisi": "1 ayet"
-  },
-  {
    "url": "https://www.kuranvemeali.com/tecessus-ile-ilgili-ayetler",
    "baslik": "Tecessüs",
    "ayet_sayisi": "1 ayet"
@@ -15,6 +10,11 @@
    "url": "https://www.kuranvemeali.com/temiz-kalp-ile-ilgili-ayetler",
    "baslik": "Temiz Kalp",
    "ayet_sayisi": "1 ayet"
+  },
+  {
+   "url": "https://www.kuranvemeali.com/ustun-iyilik-birr-ile-ilgili-ayetler",
+   "baslik": "Üstün İyilik (Birr)",
+   "ayet_sayisi": "6 ayet"
   }
  ],
  "sorular": [
